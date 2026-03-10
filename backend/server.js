@@ -32,4 +32,4 @@ app.post("/api/search", async (req, res) => {
   }
 });
 
-app.listen(3000, () => console.log("✅ Server running at http://localhost:3000/home.html"));
+app.listen(3000, () => console.log("✅ Server running at http://localhost:3000/index.html"));
